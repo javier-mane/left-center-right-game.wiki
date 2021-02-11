@@ -1,6 +1,6 @@
-# LCR dice game is a board game that you can play with your friends.
+## LCR dice game is a board game that you can play with your friends.
 
-## It requires a minimum of 3 people, 3 dice, and 3 chips, cookies or coins per person. More players = More fun!
+It requires a minimum of 3 people, 3 dice, and 3 chips, cookies or coins per person. More players = More fun!
 
 These dice rotate randomly and independently (just like real ones), and you can easily change the number of dice you need to roll.
 
