@@ -8,3 +8,4 @@ Estos dados giran aleatoriamente y de manera independiente (tal como los reales)
 
 Instucciones: 
 
+[En Español](https://github.com/javier-mane/left-center-right-game/wiki/Reglas-en-Espa%C3%B1ol)
